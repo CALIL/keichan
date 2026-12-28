@@ -7,9 +7,9 @@
     "serve": "vite preview"
   },
   "dependencies": {
-    "@blueprintjs/core": "^6.24.0",
+    "@blueprintjs/core": "^6.25.1",
     "@blueprintjs/icons": "^6.13.0",
-    "@noble/hashes": "^2.5.0",
+    "@noble/hashes": "^2.5.1",
     "@vitejs/plugin-react": "^6.3.1",
     "howler": "^2.2.4",
     "isbn3": "^2.0.14",
@@ -20,12 +20,12 @@
   },
   "devDependencies": {
     "@types/node": "^24.19.5",
-    "@types/react": "^19.3.3",
+    "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
     "jsdom": "^31.3.0",
     "sass": "^1.109.0",
-    "typescript": "^7.0.2",
-    "vite": "^8.4.2",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.4",
     "vitest": "^5.1.2"
   }
 }
